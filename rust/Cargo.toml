@@ -1,6 +1,6 @@
 [package]
 name = "decision_stack_core"
-version = "1.0.1"
+version = "1.0.2"
 edition = "2021"
 license = "Apache-2.0"
 description = "Pure Safe Rust core for decision stack unwinding, Popperian falsifier gating, Kahneman cognitive bias scanning, and Solomon's-paradox 3rd-person reframing."

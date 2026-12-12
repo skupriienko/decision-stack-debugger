@@ -56,7 +56,7 @@ def _round4(v: float) -> float:
 
 
 def ping() -> dict[str, Any]:
-    return {"worker": "python-fallback", "version": "1.0.1", "forbid_unsafe": True}
+    return {"worker": "python-fallback", "version": "1.0.2", "forbid_unsafe": True}
 
 
 def unwind_decision_trace(
